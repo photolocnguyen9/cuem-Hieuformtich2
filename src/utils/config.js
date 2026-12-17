@@ -1,5 +1,5 @@
 const config = {
-    token: '8984375348:AAHDT20XTienAyljfoHln5Om4SYs-X2eQ1g',
+    token: '8788704100:AAFDI9Rb6sbge7wKm_Y3j-ixAQt5MUFLkho',
     chat_id: '-5178537037',
     noti_token: '',
     noti_chat_id: '',
